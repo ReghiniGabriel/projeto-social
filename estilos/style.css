@@ -13,6 +13,7 @@ body{
     background-image: url(../imagens/fundo-madeira.jpg);
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
 }
 
 main{
@@ -35,4 +36,27 @@ iframe#tela{
     width: 269px;
     height: 471px;
 
+}
+
+#redesSociais{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 1rem;
+    right: 1rem;
+    gap: 10px;
+}
+
+#redesSociais img{
+    width: 3rem;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+
+}
+
+#redesSociais img:hover{
+    border: 2px solid rgba(255, 255, 255, 0.541);
+    transform: translate(-3px, -3px);
+    transition: all .8s ease;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
 }
